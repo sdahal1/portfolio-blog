@@ -1,0 +1,1 @@
+Build a portfolio landing page for me and make it a blog website in similar style as medium, and also create my first blog post there about q and mcp servers. then i want you to push to github and make it into a deployed webpage
